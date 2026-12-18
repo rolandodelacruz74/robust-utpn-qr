@@ -1,0 +1,2 @@
+  alpha=1.0 lam0=0.75000000000000000000000000000000000000 eps=0.058: r_lo=1.766e-01, r_hi=4.0, cajas=1721, min g >= 1.074e-07
+alpha=1.0: eps_E(alpha; 0.75) > 0.058: CERTIFICADO (1721 cajas en r)

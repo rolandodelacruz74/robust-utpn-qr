@@ -1,0 +1,6 @@
+alpha=0.5 n=500 eps=0.0680 realizado=0.0680 (f=0.5): cara MDPDE 0.000  MLE 0.355  2TML-FS 0.000  [2TML NaN 0]  (63 s)
+alpha=0.5 n=500 eps=0.1020 realizado=0.1020 (f=0.75): cara MDPDE 0.015  MLE 0.865  2TML-FS 0.000  [2TML NaN 0]  (125 s)
+alpha=0.5 n=500 eps=0.1360 realizado=0.1360 (f=1.0): cara MDPDE 0.445  MLE 0.910  2TML-FS 0.000  [2TML NaN 0]  (188 s)
+alpha=0.5 n=500 eps=0.1700 realizado=0.1700 (f=1.25): cara MDPDE 0.990  MLE 0.835  2TML-FS 0.020  [2TML NaN 0]  (295 s)
+alpha=0.5 n=500 eps=0.2040 realizado=0.2040 (f=1.5): cara MDPDE 1.000  MLE 0.390  2TML-FS 0.050  [2TML NaN 0]  (386 s)
+alpha=0.5 n=500 eps=0.2720 realizado=0.2720 (f=2.0): cara MDPDE 1.000  MLE 0.000  2TML-FS 0.115  [2TML NaN 0]  (450 s)

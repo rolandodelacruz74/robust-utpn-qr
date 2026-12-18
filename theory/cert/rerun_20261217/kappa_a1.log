@@ -1,0 +1,6 @@
+alpha=1 eps=0.058 kbar=0.029 lambda0=0.75000000000000000000000000000000000000: M0=0.403531 kL=0.88400 kU(Holder)=0.27142
+M_-=1.7831e-01 M_+=1.2906e+00 s_spread=1.7831e-01 s_big=2.5813 u in [2.497e-02, 20.932] (a<=0)
+cola certificada para a <= -1025.16
+  cajas 20000, pila 7252, {'noz': 605, 'tail': 0, 'spread': 0, 'big': 0, 'ok': 10574, 'split': 9426, 'zcells': 561463, 'fail': 0}, 4s
+  total cajas 88718, {'noz': 5722, 'tail': 847, 'spread': 4824, 'big': 0, 'ok': 48559, 'split': 40159, 'zcells': 5581962, 'fail': 0}, 30s
+CERTIFICADO

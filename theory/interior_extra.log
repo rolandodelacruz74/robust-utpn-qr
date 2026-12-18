@@ -1,0 +1,15 @@
+(1) (D_P,c) por R-Lema 1 (cota explicita, valida para todo K):
+  eps=0.05 c=0.00: cara b=1: 1.895 > 0.202 True; cara b=0: 2.043 > 0.187 True
+  eps=0.05 c=0.01: cara b=1: 1.877 > 0.203 True; cara b=0: 2.017 > 0.188 True
+  eps=0.05 c=0.02: cara b=1: 1.859 > 0.205 True; cara b=0: 1.989 > 0.189 True
+  eps=0.07 c=0.00: cara b=1: 1.844 > 0.310 True; cara b=0: 1.988 > 0.287 True
+  eps=0.07 c=0.01: cara b=1: 1.827 > 0.312 True; cara b=0: 1.963 > 0.289 True
+  eps=0.07 c=0.02: cara b=1: 1.809 > 0.316 True; cara b=0: 1.936 > 0.291 True
+  eps=0.10 c=0.00: cara b=1: 1.769 > 0.534 True; cara b=0: 1.906 > 0.496 True
+  eps=0.10 c=0.01: cara b=1: 1.752 > 0.543 True; cara b=0: 1.882 > 0.501 True
+  eps=0.10 c=0.02: cara b=1: 1.734 > 0.552 True; cara b=0: 1.856 > 0.508 True
+
+(2) infimo exacto sobre la cara de regresion con eps = 0.10:
+  c=0.00: inf cara = -3.7011 (gamma = [-0.522  0.427 -0.32 ]), H^c(theta_bar) = -3.6903, diferencia = -0.0108
+  c=0.01: inf cara = -3.6630 (gamma = [-0.536  0.435 -0.326]), H^c(theta_bar) = -3.6490, diferencia = -0.0141
+  c=0.02: inf cara = -3.6228 (gamma = [-0.549  0.444 -0.333]), H^c(theta_bar) = -3.6058, diferencia = -0.0170

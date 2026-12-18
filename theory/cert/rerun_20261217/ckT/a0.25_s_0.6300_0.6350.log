@@ -1,0 +1,17 @@
+alpha=0.25 eps=0.048 kbar=0.10 lambda0=[0.63 +/- 5.01e-3]: M0=0.792142 kL=3.76000 kU(Holder)=0.35262
+M_-=4.1257e-01 M_+=2.4424e+00 s_spread=2.8974e-02 s_big=86.8810 u in [6.593e-04, 23713.703] (a<=0)
+cola certificada para a <= -11505063.55
+  cajas 20000, pila 1798, {'noz': 8355, 'tail': 792, 'spread': 1537, 'big': 0, 'ok': 13301, 'split': 6699, 'zcells': 613003, 'fail': 0}, 4s
+  cajas 40000, pila 1498, {'noz': 18057, 'tail': 1125, 'spread': 1652, 'big': 0, 'ok': 23451, 'split': 16549, 'zcells': 1877373, 'fail': 0}, 10s
+  cajas 60000, pila 1382, {'noz': 27858, 'tail': 1336, 'spread': 1698, 'big': 0, 'ok': 33509, 'split': 26491, 'zcells': 2699126, 'fail': 0}, 15s
+  cajas 80000, pila 1264, {'noz': 37621, 'tail': 1586, 'spread': 1744, 'big': 0, 'ok': 43568, 'split': 36432, 'zcells': 4633096, 'fail': 0}, 25s
+  cajas 100000, pila 1264, {'noz': 47511, 'tail': 1696, 'spread': 1744, 'big': 0, 'ok': 53568, 'split': 46432, 'zcells': 8578780, 'fail': 0}, 44s
+  cajas 120000, pila 1206, {'noz': 57474, 'tail': 1739, 'spread': 1767, 'big': 0, 'ok': 63597, 'split': 56403, 'zcells': 10728366, 'fail': 0}, 55s
+  cajas 160000, pila 1144, {'noz': 77133, 'tail': 2088, 'spread': 1790, 'big': 0, 'ok': 83628, 'split': 76372, 'zcells': 11511281, 'fail': 0}, 60s
+  cajas 200000, pila 1026, {'noz': 96881, 'tail': 2353, 'spread': 1836, 'big': 0, 'ok': 103687, 'split': 96313, 'zcells': 19232402, 'fail': 0}, 97s
+  cajas 220000, pila 1026, {'noz': 106881, 'tail': 2353, 'spread': 1836, 'big': 0, 'ok': 113687, 'split': 106313, 'zcells': 26536676, 'fail': 0}, 131s
+  cajas 240000, pila 1028, {'noz': 116758, 'tail': 2475, 'spread': 1836, 'big': 0, 'ok': 123686, 'split': 116314, 'zcells': 31181314, 'fail': 0}, 154s
+  cajas 260000, pila 968, {'noz': 126509, 'tail': 2731, 'spread': 1859, 'big': 0, 'ok': 133716, 'split': 126284, 'zcells': 34434325, 'fail': 0}, 169s
+  cajas 280000, pila 966, {'noz': 136365, 'tail': 2876, 'spread': 1859, 'big': 0, 'ok': 143717, 'split': 136283, 'zcells': 36553753, 'fail': 0}, 180s
+  total cajas 298088, {'noz': 144553, 'tail': 3847, 'spread': 2227, 'big': 0, 'ok': 153244, 'split': 144844, 'zcells': 36553753, 'fail': 0}, 181s
+CERTIFICADO

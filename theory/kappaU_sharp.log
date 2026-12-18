@@ -1,0 +1,12 @@
+alpha= 0.1: eps=0.0207  kappa_L=9.7727  kappa_U(Holder)=0.2855  kappa_U(exacto)=0.0231  razon=0.081
+alpha= 0.1: eps=0.0413  kappa_L=9.5455  kappa_U(Holder)=0.6861  kappa_U(exacto)=0.1261  razon=0.184
+alpha= 0.1: eps=0.0620  kappa_L=9.3182  kappa_U(Holder)=1.3881  kappa_U(exacto)=0.2535  razon=0.183
+alpha=0.25: eps=0.0400  kappa_L=3.8000  kappa_U(Holder)=0.2845  kappa_U(exacto)=0.0148  razon=0.052
+alpha=0.25: eps=0.0800  kappa_L=3.6000  kappa_U(Holder)=0.6860  kappa_U(exacto)=0.0667  razon=0.097
+alpha=0.25: eps=0.1200  kappa_L=3.4000  kappa_U(Holder)=1.4215  kappa_U(exacto)=0.1516  razon=0.107
+alpha= 0.5: eps=0.0556  kappa_L=1.8333  kappa_U(Holder)=0.2863  kappa_U(exacto)=0.0156  razon=0.054
+alpha= 0.5: eps=0.1111  kappa_L=1.6667  kappa_U(Holder)=0.7037  kappa_U(exacto)=0.0653  razon=0.093
+alpha= 0.5: eps=0.1667  kappa_L=1.5000  kappa_U(Holder)=1.5429  kappa_U(exacto)=0.1526  razon=0.099
+alpha= 1.0: eps=0.0625  kappa_L=0.8750  kappa_U(Holder)=0.2969  kappa_U(exacto)=0.0304  razon=0.102
+alpha= 1.0: eps=0.1250  kappa_L=0.7500  kappa_U(Holder)=0.7812  kappa_U(exacto)=0.1478  razon=0.189
+alpha= 1.0: eps=0.1875  kappa_L=0.6250  kappa_U(Holder)=2.0156  kappa_U(exacto)=0.3447  razon=0.171

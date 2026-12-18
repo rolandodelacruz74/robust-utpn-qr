@@ -1,0 +1,29 @@
+python3 run_sim.py S2 0 1000
+python3 run_sim.py S2 1 1000
+python3 run_sim.py S2 2 1000
+python3 run_sim.py S2 3 1000
+python3 run_sim.py S2 4 1000
+python3 run_sim.py S2 5 1000
+python3 run_sim.py S2 6 1000
+python3 run_sim.py S2 7 1000
+python3 run_sim.py S2 8 1000
+python3 run_sim.py S1 0.75 100 1000
+python3 run_sim.py S1 0.75 250 1000
+python3 run_sim.py S1 0.75 500 1000
+python3 run_sim.py S1 0.75 1000 1000
+python3 run_sim.py S1 -1 100 1000
+python3 run_sim.py S1 -1 250 1000
+python3 run_sim.py S1 -1 500 1000
+python3 run_sim.py S1 -1 1000 1000
+python3 run_sim.py S1 3 100 1000
+python3 run_sim.py S1 3 250 1000
+python3 run_sim.py S1 3 500 1000
+python3 run_sim.py S1 3 1000 1000
+python3 run_breakdown.py 0.1 500 200
+python3 run_breakdown.py 0.25 500 200
+python3 run_breakdown.py 0.5 500 200
+python3 run_breakdown.py 1 500 200
+python3 run_breakdown.py 0.1 2000 100
+python3 run_breakdown.py 0.25 2000 100
+python3 run_breakdown.py 0.5 2000 100
+python3 run_breakdown.py 1 2000 100

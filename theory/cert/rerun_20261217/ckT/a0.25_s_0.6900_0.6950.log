@@ -1,0 +1,9 @@
+alpha=0.25 eps=0.048 kbar=0.10 lambda0=[0.69 +/- 5.01e-3]: M0=0.787563 kL=3.76000 kU(Holder)=0.35264
+M_-=4.0893e-01 M_+=2.4327e+00 s_spread=2.7963e-02 s_big=85.5116 u in [6.141e-04, 22972.077] (a<=0)
+cola certificada para a <= -11505063.55
+  cajas 40000, pila 1504, {'noz': 18033, 'tail': 1128, 'spread': 1648, 'big': 0, 'ok': 23448, 'split': 16552, 'zcells': 1876492, 'fail': 0}, 11s
+  cajas 120000, pila 1206, {'noz': 57433, 'tail': 1762, 'spread': 1763, 'big': 0, 'ok': 63597, 'split': 56403, 'zcells': 10891762, 'fail': 0}, 57s
+  cajas 180000, pila 1086, {'noz': 87027, 'tail': 2182, 'spread': 1809, 'big': 0, 'ok': 93657, 'split': 86343, 'zcells': 12503044, 'fail': 0}, 68s
+  cajas 320000, pila 910, {'noz': 155782, 'tail': 3446, 'spread': 1878, 'big': 0, 'ok': 163745, 'split': 156255, 'zcells': 38602907, 'fail': 0}, 196s
+  total cajas 321550, {'noz': 156032, 'tail': 4081, 'spread': 2223, 'big': 0, 'ok': 164975, 'split': 156575, 'zcells': 38602907, 'fail': 0}, 196s
+CERTIFICADO

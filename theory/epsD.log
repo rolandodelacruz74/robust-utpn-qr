@@ -1,0 +1,13 @@
+Diseno del Estudio C: sigma0 = exp(-1 + 0.4 x - 0.3 b), x ~ N(0,1), b binaria; caras relevantes {b=0} y {b=1} (las caras en x extremos tienen razon de orden n)
+binaria balanceada (p=0,5)     alpha= 0.1: r_D= 0.965  eps_D=0.0825  eps_E(lambda0=0.75)=0.0199  -> umbral efectivo 0.0199
+binaria balanceada (p=0,5)     alpha=0.25: r_D= 0.923  eps_D=0.1481  eps_E(lambda0=0.75)=0.0532  -> umbral efectivo 0.0532
+binaria balanceada (p=0,5)     alpha= 0.5: r_D= 0.857  eps_D=0.1562  eps_E(lambda0=0.75)=0.0750  -> umbral efectivo 0.0750
+binaria balanceada (p=0,5)     alpha=   1: r_D= 0.739  eps_D=0.1042  eps_E(lambda0=0.75)=0.0582  -> umbral efectivo 0.0582
+binaria desbalanceada (p=0,2)  alpha= 0.1: r_D= 0.261  eps_D=0.0745  eps_E(lambda0=0.75)=0.0199  -> umbral efectivo 0.0199
+binaria desbalanceada (p=0,2)  alpha=0.25: r_D= 0.273  eps_D=0.0986  eps_E(lambda0=0.75)=0.0532  -> umbral efectivo 0.0532
+binaria desbalanceada (p=0,2)  alpha= 0.5: r_D= 0.294  eps_D=0.0886  eps_E(lambda0=0.75)=0.0750  -> umbral efectivo 0.0750
+binaria desbalanceada (p=0,2)  alpha=   1: r_D= 0.342  eps_D=0.0629  eps_E(lambda0=0.75)=0.0582  -> umbral efectivo 0.0582
+binaria rara (p=0,05)          alpha= 0.1: r_D= 0.055  eps_D=0.0342  eps_E(lambda0=0.75)=0.0199  -> umbral efectivo 0.0199
+binaria rara (p=0,05)          alpha=0.25: r_D= 0.057  eps_D=0.0319  eps_E(lambda0=0.75)=0.0532  -> umbral efectivo 0.0319
+binaria rara (p=0,05)          alpha= 0.5: r_D= 0.062  eps_D=0.0250  eps_E(lambda0=0.75)=0.0750  -> umbral efectivo 0.0250
+binaria rara (p=0,05)          alpha=   1: r_D= 0.071  eps_D=0.0166  eps_E(lambda0=0.75)=0.0582  -> umbral efectivo 0.0166

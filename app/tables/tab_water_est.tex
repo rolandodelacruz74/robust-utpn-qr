@@ -1,0 +1,15 @@
+\begin{table}[ht]\centering\small
+\caption{Water data ($n=3457$): estimates and sandwich standard errors (covariates standardized). The MLE lies on the exponential face. $\hat c=0.01$ with $\alpha=0.25$ and $\hat c=0$ with $\alpha=0.5$, so that MDPDE-T$^{(0.5)}_{\hat c}$ is MDPDE$_{0.5}$. Standard errors ignore spatial dependence.}\label{tab:waterest}
+\begin{tabular}{lrrrrr}\toprule
+Estimator & Intercept & mhdi & region & log pop & $\lambda$\\\midrule
+MLE (face) & -- & -0.867 & 0.127 & -0.119 & $-\infty$\\
+MDPDE$_{0.25}$ & -1.750 & -0.966 & 0.059 & -0.118 & -0.045\\
+ & (0.059) & (0.031) & (0.024) & (0.021) & (0.117)\\
+MDPDE-T$_{\hat c}$ & -1.786 & -0.868 & 0.085 & -0.136 & 0.056\\
+ & (0.059) & (0.031) & (0.023) & (0.022) & (0.124)\\
+MDPDE$_{0.5}$ & -1.835 & -1.085 & 0.048 & -0.091 & 0.103\\
+ & (0.070) & (0.042) & (0.029) & (0.026) & (0.124)\\
+2TML-FS & -1.784 & -0.895 & 0.058 & -0.138 & 0.024\\
+ & (0.035) & (0.020) & (0.020) & (0.015) & (0.077)\\
+\bottomrule\end{tabular}
+\end{table}

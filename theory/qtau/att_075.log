@@ -1,0 +1,5 @@
+lam0=0.75 eps=0.01: min lam~=0.710 (objetivo lam'=-5, mu'=2.40)
+lam0=0.75 eps=0.02: min lam~=0.680 (objetivo lam'=-5, mu'=2.20)
+lam0=0.75 eps=0.03: min lam~=0.627 (objetivo lam'=-2.3, mu'=1.60)
+lam0=0.75 eps=0.05: min lam~=0.536 (objetivo lam'=-5, mu'=2.20)
+lam0=0.75 eps=0.08: min lam~=-0.041 (objetivo lam'=-2.3, mu'=1.40)

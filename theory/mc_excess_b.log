@@ -1,0 +1,19 @@
+n = 500, R = 1000, alpha = 0.25, grilla c = [0.0025, 0.005, 0.01, 0.02, 0.04]; prueba unilateral al 5% con correccion de continuidad y asimetria; seleccion con Bonferroni 5%/5 y la misma correccion.
+
+== 5% U(0,0.02) en z
+  prueba de banda (0, 0.01]: rechazo 0.902; T medio 3.93, DE 1.58
+  c_hat: 0.0: 0.042, 0.0025: 0.012, 0.005: 0.021, 0.01: 0.077, 0.02: 0.843, 0.04: 0.005
+    MDPDE-T c=0.01: cara 0, sesgo lambda -0.1967, RMSE lambda 0.2639, cobertura lambda 0.850
+   MDPDE-T c=c_hat: cara 0, sesgo lambda 0.0011, RMSE lambda 0.1798, cobertura lambda 0.922
+
+== 5% en z=3 (solo cola)
+  prueba de banda (0, 0.01]: rechazo 0.027; T medio -0.21, DE 0.99
+  c_hat: 0.0: 0.974, 0.0025: 0.005, 0.005: 0.005, 0.01: 0.004, 0.02: 0.008, 0.04: 0.004
+    MDPDE-T c=0.01: cara 1, sesgo lambda -0.0819, RMSE lambda 0.2135, cobertura lambda 0.967
+   MDPDE-T c=c_hat: cara 1, sesgo lambda -0.0708, RMSE lambda 0.2010, cobertura lambda 0.965
+
+== 5% z=0.001 + 5% z=3
+  prueba de banda (0, 0.01]: rechazo 0.999; T medio 8.61, DE 2.17
+  c_hat: 0.0: 0.000, 0.0025: 0.994, 0.005: 0.002, 0.01: 0.001, 0.02: 0.001, 0.04: 0.002
+    MDPDE-T c=0.01: cara 1, sesgo lambda -0.0906, RMSE lambda 0.2250, cobertura lambda 0.975
+   MDPDE-T c=c_hat: cara 1, sesgo lambda -0.0826, RMSE lambda 0.2196, cobertura lambda 0.970

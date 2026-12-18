@@ -1,0 +1,11 @@
+alpha=0.25 eps=0.048 kbar=0.10 lambda0=[0.66 +/- 5.01e-3]: M0=0.789839 kL=3.76000 kU(Holder)=0.35263
+M_-=4.1075e-01 M_+=2.4375e+00 s_spread=2.8464e-02 s_big=86.1869 u in [6.363e-04, 23336.322] (a<=0)
+cola certificada para a <= -11505063.55
+  cajas 20000, pila 1798, {'noz': 8340, 'tail': 792, 'spread': 1534, 'big': 0, 'ok': 13301, 'split': 6699, 'zcells': 609274, 'fail': 0}, 4s
+  cajas 140000, pila 1144, {'noz': 67262, 'tail': 1944, 'spread': 1787, 'big': 0, 'ok': 73628, 'split': 66372, 'zcells': 11805709, 'fail': 0}, 63s
+  cajas 220000, pila 1026, {'noz': 106854, 'tail': 2365, 'spread': 1833, 'big': 0, 'ok': 113687, 'split': 106313, 'zcells': 25410292, 'fail': 0}, 130s
+  cajas 240000, pila 1026, {'noz': 116848, 'tail': 2371, 'spread': 1833, 'big': 0, 'ok': 123687, 'split': 116313, 'zcells': 30584374, 'fail': 0}, 155s
+  cajas 260000, pila 970, {'noz': 126509, 'tail': 2715, 'spread': 1856, 'big': 0, 'ok': 133715, 'split': 126285, 'zcells': 35152873, 'fail': 0}, 177s
+  cajas 280000, pila 966, {'noz': 136340, 'tail': 2886, 'spread': 1856, 'big': 0, 'ok': 143717, 'split': 136283, 'zcells': 38772616, 'fail': 0}, 194s
+  total cajas 313804, {'noz': 152198, 'tail': 4045, 'spread': 2224, 'big': 0, 'ok': 161102, 'split': 152702, 'zcells': 40021823, 'fail': 0}, 202s
+CERTIFICADO

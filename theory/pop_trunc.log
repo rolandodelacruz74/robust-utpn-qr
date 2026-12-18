@@ -1,0 +1,7 @@
+Funcional poblacional truncado, 5% en z = 3; disenno con |x| <= 3. Valor en el minimo interior frente a la cara (lambda -> -inf).
+alpha=0.25 c=0.00 eps=0.05: interior theta=[-0.939  0.417 -0.313  0.673] H=-3.942570 | cara (lambda=-2000) H=-3.889000 | interior
+alpha=0.25 c=0.00 eps=0.07: interior theta=[-0.901  0.427 -0.32   0.622] H=-3.840818 | cara (lambda=-2000) H=-3.812284 | interior
+alpha=0.25 c=0.01 eps=0.05: interior theta=[-0.936  0.417 -0.313  0.666] H=-3.898861 | cara (lambda=-2000) H=-3.849992 | interior
+alpha=0.25 c=0.01 eps=0.07: interior theta=[-0.896  0.428 -0.321  0.61 ] H=-3.797997 | cara (lambda=-2000) H=-3.773625 | interior
+alpha=0.25 c=0.02 eps=0.05: interior theta=[-0.933  0.418 -0.313  0.659] H=-3.853144 | cara (lambda=-2000) H=-3.808717 | interior
+alpha=0.25 c=0.02 eps=0.07: interior theta=[-0.89   0.428 -0.321  0.597] H=-3.753213 | cara (lambda=-2000) H=-3.732755 | interior

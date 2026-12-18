@@ -1,0 +1,7 @@
+lam0=3.0 eps=0.0: min lam~ = 3.000 (y_c=0.00), max lam~ = 3.000 (y_c=0.00)
+lam0=3.0 eps=0.05: min lam~ = 2.839 (y_c=-2.00), max lam~ = 2.970 (y_c=2.00)
+lam0=3.0 eps=0.1: min lam~ = 2.673 (y_c=-1.50), max lam~ = 3.134 (y_c=1.00)
+lam0=3.0 eps=0.15: min lam~ = 2.499 (y_c=-1.50), max lam~ = 3.218 (y_c=1.00)
+lam0=3.0 eps=0.2: min lam~ = 2.318 (y_c=-2.50), max lam~ = 3.316 (y_c=1.00)
+lam0=3.0 eps=0.25: min lam~ = 2.117 (y_c=-3.00), max lam~ = 3.434 (y_c=1.00)
+lam0=3.0 eps=0.3: min lam~ = 1.894 (y_c=-5.00), max lam~ = 3.576 (y_c=1.00)

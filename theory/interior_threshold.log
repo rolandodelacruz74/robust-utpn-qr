@@ -1,0 +1,4 @@
+alpha = 0.25, lambda0 = 0.75, contaminacion en z_c = 3; x ~ N(0,1) truncada a [-3,3], b ~ Bern(0.5)
+c = 0.00: criterio agregado se cumple hasta eps = 0.0916; cara = interior en eps = 0.0919
+c = 0.01: criterio agregado se cumple hasta eps = 0.0888; cara = interior en eps = 0.0892
+c = 0.02: criterio agregado se cumple hasta eps = 0.0861; cara = interior en eps = 0.0865

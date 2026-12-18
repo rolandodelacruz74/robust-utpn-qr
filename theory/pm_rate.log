@@ -1,0 +1,10 @@
+alpha=0.25 lambda0=0.75: eps_pm en [0.0636948, 0.0637762]; 2*lambda0^2*eps_pm = 0.0717; t*/E_F(Z) = 6.646005425686626
+alpha=0.25 lambda0=-1.0: eps_pm en [0.019494, 0.0195189]; 2*lambda0^2*eps_pm = 0.0390; t*/E_F(Z) = 9.674093061899313
+alpha=0.5 lambda0=0.75: eps_pm en [0.133266, 0.133436]; 2*lambda0^2*eps_pm = 0.1501; t*/E_F(Z) = 5.484876572033787
+alpha=0.5 lambda0=-1.0: eps_pm en [0.0480918, 0.0481532]; 2*lambda0^2*eps_pm = 0.0963; t*/E_F(Z) = 6.520923883155451
+alpha=0.25 lambda0=-3.0: eps_pm en [0.00765356, 0.00766334]; 2*lambda0^2*eps_pm = 0.1379; t*/E_F(Z) = 10.060327716341444
+alpha=0.5 lambda0=-3.0: eps_pm en [0.0177813, 0.017804]; 2*lambda0^2*eps_pm = 0.3205; t*/E_F(Z) = 5.954055627615609
+alpha=0.25 lambda0=-6.0: eps_pm en [0.002713, 0.00271647]; 2*lambda0^2*eps_pm = 0.1956; t*/E_F(Z) = 10.004261109479364
+alpha=0.5 lambda0=-6.0: eps_pm en [0.0060121, 0.00601978]; 2*lambda0^2*eps_pm = 0.4334; t*/E_F(Z) = 5.724005732247532
+alpha=0.25 lambda0=-12.0: eps_pm en [0.000772022, 0.000773009]; 2*lambda0^2*eps_pm = 0.2226; t*/E_F(Z) = 9.739627952792755
+alpha=0.5 lambda0=-12.0: eps_pm en [0.00165494, 0.00165706]; 2*lambda0^2*eps_pm = 0.4772; t*/E_F(Z) = 5.64459349643912

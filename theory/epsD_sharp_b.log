@@ -1,0 +1,32 @@
+alpha=0.5: eps=0.0111 exacto=0.00030 Holder=0.02603
+alpha=0.5: eps=0.0333 exacto=0.00289 Holder=0.08513
+alpha=0.5: eps=0.0556 exacto=0.00849 Holder=0.15617
+alpha=0.5: eps=0.0778 exacto=0.01761 Holder=0.24358
+alpha=0.5: eps=0.1000 exacto=0.03083 Holder=0.35445
+alpha=0.5: eps=0.1222 exacto=0.04877 Holder=0.50116
+alpha=0.5: eps=0.1444 exacto=0.07217 Holder=0.70762
+alpha=0.5: eps=0.1667 exacto=0.10175 Holder=1.02860
+alpha=0.5: eps=0.1889 exacto=0.13675 Holder=1.63183
+alpha=0.5: eps=0.2111 exacto=0.17752 Holder=3.58571
+alpha=0.5: p_b=0.5: r_D=0.8607  eps_D(exacto) = > 0.2111 (no se cruza en la grilla)
+alpha=0.5: p_b=0.5: r_D=0.8607  eps_D(Holder) = 0.1550
+alpha=0.5: p_b=0.2: r_D=0.2905  eps_D(exacto) = > 0.2111 (no se cruza en la grilla)
+alpha=0.5: p_b=0.2: r_D=0.2905  eps_D(Holder) = 0.0872
+alpha=0.5: p_b=0.05: r_D=0.0611  eps_D(exacto) = 0.1340
+alpha=0.5: p_b=0.05: r_D=0.0611  eps_D(Holder) = 0.0243
+alpha=1.0: eps=0.0125 exacto=0.00106 Holder=0.05280
+alpha=1.0: eps=0.0375 exacto=0.01091 Holder=0.17826
+alpha=1.0: eps=0.0625 exacto=0.03475 Holder=0.33929
+alpha=1.0: eps=0.0875 exacto=0.07857 Holder=0.55274
+alpha=1.0: eps=0.1125 exacto=0.15024 Holder=0.84787
+alpha=1.0: eps=0.1375 exacto=0.25014 Holder=1.28017
+alpha=1.0: eps=0.1625 exacto=0.37962 Holder=1.96892
+alpha=1.0: eps=0.1875 exacto=0.55158 Holder=3.22500
+alpha=1.0: eps=0.2125 exacto=0.78846 Holder=6.19022
+alpha=1.0: eps=0.2375 exacto=1.13787 Holder=21.14881
+alpha=1.0: p_b=0.5: r_D=0.7408  eps_D(exacto) = 0.2075
+alpha=1.0: p_b=0.5: r_D=0.7408  eps_D(Holder) = 0.1034
+alpha=1.0: p_b=0.2: r_D=0.3375  eps_D(exacto) = 0.1544
+alpha=1.0: p_b=0.2: r_D=0.3375  eps_D(Holder) = 0.0622
+alpha=1.0: p_b=0.05: r_D=0.0710  eps_D(exacto) = 0.0832
+alpha=1.0: p_b=0.05: r_D=0.0710  eps_D(Holder) = 0.0161

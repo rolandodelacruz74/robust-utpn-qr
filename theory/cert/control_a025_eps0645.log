@@ -1,0 +1,90 @@
+eps = [0.0645000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.34e-156], t = 7.50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000: r_hat = 0.6661952523, F_up = [-2.88253002130819075016032860826861549255689398534417946133179275749667090351096156046055896338813964638487339307166948914981376197802469777542511995046877 +/- 3.66e-153]
+C0 = [0.78531828785021164963343812506918280142845012481911605788679525133540223779213609453134003412407779749149373083775330162025009971421350533890874999681153 +/- 2.92e-153], M+ = [1.3248942745318102467017017327622819872245972330843742817737248680622794785537256908226748418466751855607765996597639022892667299438056099640972702150654 +/- 3.03e-152], s_big = [7.52254761402757106955406620451051893667514935823647990978400475549962903617076969679266219996357737057606005685486192129055399872827186688344456754799225 +/- 2.93e-153], s_spread = [0.221869801556413797084862049479133084105447793841884545581834536607796899510484608474380630484181331050614092910505982318202762841239852050832856465489572 +/- 7.64e-155]
+dominio: a <= 7.5301, u <= 177.96; para a <= 0 basta u >= 0.03862
+region lambda >= 0: sigma en [0.0828, 3.5998], lambda en [0, 251.6] (cola certificada)
+  [lambda>=0] cajas 50000, pila 22, {'tail': 1117, 'interval': 24462, 'split': 24421, 'fail': 0}
+  [lambda>=0] cajas 100000, pila 20, {'tail': 1117, 'interval': 49463, 'split': 49420, 'fail': 0}
+  [lambda>=0] cajas 250000, pila 24, {'tail': 1117, 'interval': 124461, 'split': 124422, 'fail': 0}
+  [lambda>=0] cajas 300000, pila 26, {'tail': 1117, 'interval': 149460, 'split': 149423, 'fail': 0}
+  [lambda>=0] cajas 350000, pila 22, {'tail': 1117, 'interval': 174462, 'split': 174421, 'fail': 0}
+region lambda >= 0: CERTIFICADA; {'tail': 1117, 'interval': 185502, 'split': 185439, 'fail': 0}; 14s
+cajas iniciales: 1200
+  cajas 60000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 975, 'split': 57894, 'fail': 28429}, 24s
+  cajas 80000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 996, 'split': 77873, 'fail': 38409}, 31s
+  cajas 100000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 997, 'split': 97872, 'fail': 48408}, 40s
+  cajas 120000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1074, 'split': 117795, 'fail': 58332}, 48s
+  cajas 140000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1214, 'split': 137655, 'fail': 68191}, 56s
+  cajas 160000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1214, 'split': 157655, 'fail': 78191}, 65s
+  cajas 180000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1214, 'split': 177655, 'fail': 88191}, 74s
+  cajas 240000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1346, 'split': 237523, 'fail': 118060}, 100s
+  cajas 260000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1365, 'split': 257504, 'fail': 128042}, 110s
+  cajas 280000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1365, 'split': 277504, 'fail': 138040}, 118s
+  cajas 300000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1365, 'split': 297504, 'fail': 148040}, 126s
+  cajas 340000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1504, 'split': 337365, 'fail': 167901}, 144s
+  cajas 360000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1636, 'split': 357233, 'fail': 177770}, 153s
+  cajas 380000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1727, 'split': 377142, 'fail': 187679}, 162s
+  cajas 420000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1727, 'split': 417142, 'fail': 207679}, 182s
+  cajas 500000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1727, 'split': 497142, 'fail': 247677}, 216s
+  cajas 580000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1727, 'split': 577142, 'fail': 287679}, 251s
+  cajas 620000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1727, 'split': 617142, 'fail': 307679}, 270s
+  cajas 640000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1727, 'split': 637142, 'fail': 317679}, 278s
+  cajas 660000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1873, 'split': 656996, 'fail': 327532}, 287s
+  cajas 680000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1912, 'split': 676957, 'fail': 337493}, 296s
+  cajas 700000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1912, 'split': 696957, 'fail': 347493}, 305s
+  cajas 720000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 1912, 'split': 716957, 'fail': 357493}, 315s
+  cajas 760000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2090, 'split': 756779, 'fail': 377316}, 331s
+  cajas 900000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2090, 'split': 896779, 'fail': 447314}, 392s
+  cajas 920000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2090, 'split': 916779, 'fail': 457314}, 401s
+  cajas 980000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2090, 'split': 976779, 'fail': 487314}, 429s
+  cajas 1020000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2090, 'split': 1016779, 'fail': 507316}, 446s
+  cajas 1040000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2090, 'split': 1036779, 'fail': 517316}, 454s
+  cajas 1060000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2090, 'split': 1056779, 'fail': 527314}, 465s
+  cajas 1120000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2385, 'split': 1116484, 'fail': 557021}, 492s
+  cajas 1220000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2718, 'split': 1216151, 'fail': 606688}, 536s
+  cajas 1240000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2718, 'split': 1236151, 'fail': 616688}, 547s
+  cajas 1260000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2788, 'split': 1256081, 'fail': 626617}, 556s
+  cajas 1280000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2809, 'split': 1276060, 'fail': 636595}, 565s
+  cajas 1320000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1316048, 'fail': 656584}, 583s
+  cajas 1340000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1336048, 'fail': 666584}, 592s
+  cajas 1360000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1356048, 'fail': 676586}, 600s
+  cajas 1420000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1416048, 'fail': 706584}, 628s
+  cajas 1440000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1436048, 'fail': 716584}, 637s
+  cajas 1460000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1456048, 'fail': 726584}, 646s
+  cajas 1480000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1476048, 'fail': 736584}, 656s
+  cajas 1540000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1536048, 'fail': 766584}, 685s
+  cajas 1580000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1576048, 'fail': 786584}, 703s
+  cajas 1640000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1636048, 'fail': 816586}, 730s
+  cajas 1660000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1656048, 'fail': 826584}, 740s
+  cajas 1800000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1796048, 'fail': 896584}, 806s
+  cajas 1820000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1816048, 'fail': 906584}, 815s
+  cajas 1840000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1836048, 'fail': 916584}, 824s
+  cajas 1940000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1936048, 'fail': 966584}, 870s
+  cajas 1960000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 1956048, 'fail': 976586}, 881s
+  cajas 2020000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2016048, 'fail': 1006584}, 913s
+  cajas 2120000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2116048, 'fail': 1056584}, 959s
+  cajas 2160000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2156048, 'fail': 1076586}, 977s
+  cajas 2180000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2176048, 'fail': 1086584}, 985s
+  cajas 2200000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2196048, 'fail': 1096584}, 994s
+  cajas 2220000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2216048, 'fail': 1106586}, 1003s
+  cajas 2240000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2236048, 'fail': 1116586}, 1013s
+  cajas 2260000, pila 124, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2821, 'split': 2256048, 'fail': 1126586}, 1021s
+  cajas 2300000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 2910, 'split': 2295959, 'fail': 1146495}, 1041s
+  cajas 2320000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3046, 'split': 2315823, 'fail': 1156359}, 1050s
+  cajas 2340000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3137, 'split': 2335732, 'fail': 1166268}, 1060s
+  cajas 2360000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3137, 'split': 2355732, 'fail': 1176268}, 1070s
+  cajas 2420000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3180, 'split': 2415689, 'fail': 1206225}, 1097s
+  cajas 2480000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3190, 'split': 2475679, 'fail': 1236214}, 1126s
+  cajas 2540000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3190, 'split': 2535679, 'fail': 1266216}, 1153s
+  cajas 2580000, pila 128, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3477, 'split': 2575392, 'fail': 1285928}, 1172s
+  cajas 2600000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3520, 'split': 2595349, 'fail': 1295886}, 1181s
+  cajas 2660000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2655321, 'fail': 1325856}, 1209s
+  cajas 2800000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2795321, 'fail': 1395858}, 1270s
+  cajas 2840000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2835321, 'fail': 1415858}, 1287s
+  cajas 2860000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2855321, 'fail': 1425858}, 1296s
+  cajas 2920000, pila 126, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2915321, 'fail': 1455858}, 1320s
+  cajas 2940000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2935321, 'fail': 1465856}, 1330s
+  cajas 3000000, pila 130, {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2995321, 'fail': 1495856}, 1354s
+limite de cajas alcanzado
+region a > 0: NO certificada; {'spread': 0, 'big': 0, 'face': 135, 'zero': 996, 'taylor': 3548, 'split': 2995321, 'fail': 1495856}; 1354s
+RESULTADO GLOBAL: NO certificado
+fallas (primeras 20): [(np.float64(0.6657623300443902), np.float64(0.665762330045075), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300437053), np.float64(0.6657623300443902), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300430204), np.float64(0.6657623300437053), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300423356), np.float64(0.6657623300430204), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300416508), np.float64(0.6657623300423356), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300409659), np.float64(0.6657623300416508), np.float64(0.00017438502071585394), np.float64(0.00017438502143318898)), (np.float64(0.6657623300402811), np.float64(0.6657623300409659), np.float64(0.00017438502071585394), np.float64(0.00017438502143318898)), (np.float64(0.6657623300409659), np.float64(0.6657623300416508), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300402811), np.float64(0.6657623300409659), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300375416), np.float64(0.6657623300382265), np.float64(0.00017438502143318898), np.float64(0.00017438502215052403)), (np.float64(0.6657623300395962), np.float64(0.6657623300402811), np.float64(0.00017438502071585394), np.float64(0.00017438502143318898)), (np.float64(0.6657623300389113), np.float64(0.6657623300395962), np.float64(0.00017438502071585394), np.float64(0.00017438502143318898)), (np.float64(0.6657623300395962), np.float64(0.6657623300402811), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300389113), np.float64(0.6657623300395962), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300382265), np.float64(0.6657623300389113), np.float64(0.00017438502071585394), np.float64(0.00017438502143318898)), (np.float64(0.6657623300375416), np.float64(0.6657623300382265), np.float64(0.00017438502071585394), np.float64(0.00017438502143318898)), (np.float64(0.6657623300382265), np.float64(0.6657623300389113), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300375416), np.float64(0.6657623300382265), np.float64(0.00017438501999851892), np.float64(0.00017438502071585394)), (np.float64(0.6657623300368567), np.float64(0.6657623300375416), np.float64(0.00017438502143318898), np.float64(0.00017438502215052403)), (np.float64(0.6657623300361719), np.float64(0.6657623300368567), np.float64(0.00017438502143318898), np.float64(0.00017438502215052403))]

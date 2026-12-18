@@ -1,0 +1,39 @@
+\begin{table}[ht]\centering\small
+\caption{Contamination scenarios ($n=500$, $\lambda_0=0.75$, 1000 replicates): MDPDE with $\alpha=0.1$ and $\alpha=0.5$. Columns as in Table~\ref{tab:near1}.}\label{tab:alpha}
+\begin{tabular}{lrrrrrrrrr}\toprule
+ & Face & \multicolumn{2}{c}{$\lambda$} & slope $x_1$ & \multicolumn{2}{c}{Coverage} & \multicolumn{3}{c}{RMSE $Q_\tau$ ($\times100$)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){6-7}\cmidrule(lr){8-10}
+Estimator & fits & Bias & RMSE & RMSE & $\lambda$ & $x_1$ & $\tau=0.1$ & $0.5$ & $0.9$\\\midrule
+\multicolumn{10}{l}{\emph{2\% at $z=0.001$}}\\
+MDPDE$_{0.1}$ & 0 & -0.138 & 0.205 & 0.028 & 0.90 & 0.94 & 1.60 & 1.64 & 0.96\\
+MDPDE$_{0.5}$ & 0 & -0.167 & 0.244 & 0.032 & 0.92 & 0.94 & 1.88 & 1.73 & 1.03\\
+\midrule
+\multicolumn{10}{l}{\emph{5\% at $z=0.001$}}\\
+MDPDE$_{0.1}$ & 0 & -0.406 & 0.437 & 0.028 & 0.39 & 0.95 & 1.62 & 2.55 & 1.70\\
+MDPDE$_{0.5}$ & 0 & -0.524 & 0.565 & 0.035 & 0.41 & 0.95 & 2.11 & 2.54 & 1.85\\
+\midrule
+\multicolumn{10}{l}{\emph{10\% at $z=0.001$}}\\
+MDPDE$_{0.1}$ & 0 & -0.919 & 0.939 & 0.031 & 0.00 & 0.94 & 1.78 & 4.75 & 2.98\\
+MDPDE$_{0.5}$ & 0 & -1.421 & 1.474 & 0.041 & 0.01 & 0.96 & 2.77 & 4.94 & 3.33\\
+\midrule
+\multicolumn{10}{l}{\emph{5\% $\sim U(0,0.02)$}}\\
+MDPDE$_{0.1}$ & 0 & -0.381 & 0.412 & 0.028 & 0.40 & 0.95 & 1.67 & 2.51 & 1.66\\
+MDPDE$_{0.5}$ & 0 & -0.483 & 0.523 & 0.035 & 0.44 & 0.94 & 2.11 & 2.52 & 1.79\\
+\midrule
+\multicolumn{10}{l}{\emph{2\% at $z=3$}}\\
+MDPDE$_{0.1}$ & 13 & -0.290 & 0.475 & 0.041 & 1.00 & 0.90 & 3.24 & 1.89 & 1.13\\
+MDPDE$_{0.5}$ & 0 & 0.005 & 0.160 & 0.033 & 0.96 & 0.95 & 1.91 & 1.61 & 0.87\\
+\midrule
+\multicolumn{10}{l}{\emph{5\% at $z=3$}}\\
+MDPDE$_{0.1}$ & 1000 & -- & -- & -- & -- & -- & 14.82 & 2.61 & 3.23\\
+MDPDE$_{0.5}$ & 0 & -0.015 & 0.164 & 0.034 & 0.96 & 0.95 & 2.05 & 1.69 & 0.88\\
+\midrule
+\multicolumn{10}{l}{\emph{10\% at $z=3$}}\\
+MDPDE$_{0.1}$ & 1000 & -- & -- & -- & -- & -- & 22.30 & 5.36 & 2.41\\
+MDPDE$_{0.5}$ & 0 & -0.057 & 0.180 & 0.036 & 0.97 & 0.94 & 2.42 & 1.90 & 0.90\\
+\midrule
+\multicolumn{10}{l}{\emph{5\% at $z=0.001$ + 5\% at $z=3$}}\\
+MDPDE$_{0.1}$ & 1000 & -- & -- & -- & -- & -- & 12.99 & 3.19 & 3.47\\
+MDPDE$_{0.5}$ & 0 & -0.598 & 0.646 & 0.037 & 0.37 & 0.96 & 2.71 & 2.31 & 1.85\\
+\bottomrule\end{tabular}
+\end{table}

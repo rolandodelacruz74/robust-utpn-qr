@@ -1,0 +1,39 @@
+\begin{table}[ht]\centering\small
+\caption{Contamination with $\lambda_0=-1$ ($n=500$, 1000 replicates), in the lower tail of $y$ and combined. Columns and rules as in Table~\ref{tab:near1}; for 2TML-FS, divergent fits are excluded from all columns (counts in the text) and count towards the 10\% suppression rule.}\label{tab:m1tail}
+\begin{tabular}{lrrrrrrrrr}\toprule
+ & Face & \multicolumn{2}{c}{$\lambda$} & slope $x_1$ & \multicolumn{2}{c}{Coverage} & \multicolumn{3}{c}{RMSE $Q_\tau$ ($\times100$)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){6-7}\cmidrule(lr){8-10}
+Estimator & fits & Bias & RMSE & RMSE & $\lambda$ & $x_1$ & $\tau=0.1$ & $0.5$ & $0.9$\\\midrule
+\multicolumn{10}{l}{\emph{2\% at $z=3$}}\\
+MLE & 1000 & -- & -- & -- & -- & -- & 10.37 & 3.08 & 0.49\\
+MDPDE$_{0.25}$ & 16 & -0.099 & 0.569 & 0.042 & 0.95 & 0.96 & 2.10 & 1.13 & 0.27\\
+MDPDE-T$_{0.01}$ & 29 & -0.090 & 0.575 & 0.042 & 0.94 & 0.96 & 2.13 & 1.16 & 0.29\\
+MDPDE-T$_{\hat c}$ & 15 & -0.082 & 0.567 & 0.042 & 0.94 & 0.96 & 2.10 & 1.14 & 0.28\\
+MDPDE-T$_{\hat c}^{(0.5)}$ & 2 & -0.099 & 0.743 & 0.048 & 0.93 & 0.95 & 2.38 & 1.26 & 0.31\\
+2TML-FS & 7 & 0.138 & 1.158 & 0.039 & 0.89 & 0.91 & 4.24 & 4.70 & 4.39\\
+\midrule
+\multicolumn{10}{l}{\emph{5\% at $z=3$}}\\
+MLE & 1000 & -- & -- & -- & -- & -- & 20.37 & 7.42 & 1.17\\
+MDPDE$_{0.25}$ & 304 & -- & -- & -- & -- & -- & 3.54 & 1.33 & 0.31\\
+MDPDE-T$_{0.01}$ & 352 & -- & -- & -- & -- & -- & 3.64 & 1.38 & 0.32\\
+MDPDE-T$_{\hat c}$ & 300 & -- & -- & -- & -- & -- & 3.53 & 1.34 & 0.31\\
+MDPDE-T$_{\hat c}^{(0.5)}$ & 4 & -0.161 & 0.783 & 0.050 & 0.94 & 0.94 & 2.60 & 1.37 & 0.32\\
+2TML-FS & 58 & -- & -- & -- & -- & -- & 6.90 & 7.58 & 7.53\\
+\midrule
+\multicolumn{10}{l}{\emph{10\% at $z=3$}}\\
+MLE & 1000 & -- & -- & -- & -- & -- & 33.61 & 14.59 & 2.52\\
+MDPDE$_{0.25}$ & 920 & -- & -- & -- & -- & -- & 7.60 & 2.32 & 0.36\\
+MDPDE-T$_{0.01}$ & 950 & -- & -- & -- & -- & -- & 7.69 & 2.41 & 0.38\\
+MDPDE-T$_{\hat c}$ & 917 & -- & -- & -- & -- & -- & 7.60 & 2.32 & 0.36\\
+MDPDE-T$_{\hat c}^{(0.5)}$ & 58 & -0.259 & 0.844 & 0.049 & 0.96 & 0.95 & 3.28 & 1.53 & 0.35\\
+2TML-FS & 221 & -- & -- & -- & -- & -- & 18.69 & 20.84 & 20.30\\
+\midrule
+\multicolumn{10}{l}{\emph{5\% at $z=0.001$ + 5\% at $z=3$}}\\
+MLE & 1000 & -- & -- & -- & -- & -- & 19.57 & 7.01 & 1.10\\
+MDPDE$_{0.25}$ & 910 & -- & -- & -- & -- & -- & 3.57 & 1.58 & 0.43\\
+MDPDE-T$_{0.01}$ & 410 & -- & -- & -- & -- & -- & 3.91 & 1.43 & 0.33\\
+MDPDE-T$_{\hat c}$ & 362 & -- & -- & -- & -- & -- & 3.78 & 1.39 & 0.32\\
+MDPDE-T$_{\hat c}^{(0.5)}$ & 13 & -0.187 & 0.853 & 0.052 & 0.94 & 0.94 & 2.74 & 1.42 & 0.34\\
+2TML-FS & 625 & -- & -- & -- & -- & -- & 10.47 & 11.58 & 12.01\\
+\bottomrule\end{tabular}
+\end{table}

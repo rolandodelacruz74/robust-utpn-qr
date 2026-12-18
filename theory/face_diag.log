@@ -1,0 +1,5 @@
+R = 300; convergidos segun criterio de gradiente: 0.120
+lambda-hat en (-inf, -50]: 0.947 (convergidos: 0.067)
+lambda-hat en (-50, -5]: 0.000 (convergidos: 0.000)
+lambda-hat en (-5, 0]: 0.003 (convergidos: 0.003)
+lambda-hat en (0, inf]: 0.050 (convergidos: 0.050)

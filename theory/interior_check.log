@@ -1,0 +1,31 @@
+alpha = 0.25, lambda0 = 0.75, z_c = 3.0; grilla x: 301 puntos en [-3,3]; grilla log r: dos resoluciones
+
+eps = 0.05, c = 0.00: max_x eps_c = 0.0500 (< alpha/(1+alpha)^2 = 0.1600)
+  margen de cara (unid. estandarizadas): min_x = 0.00533; absoluto min_x = 0.00619; cambio al refinar r: 2.2e-15
+  (D_P,c) cara b=1 (d = (1,0,-1)): int_(b=0) w(-H0) = 1.8992 > int_(b=1) w Delta = 0.0006: True
+  (D_P,c) cara b=0 (d = (0,0, 1)): int_(b=1) w(-H0) = 2.0435 > int_(b=0) w Delta = 0.0020: True
+
+eps = 0.05, c = 0.01: max_x eps_c = 0.0525 (< alpha/(1+alpha)^2 = 0.1600)
+  margen de cara (unid. estandarizadas): min_x = 0.00352; absoluto min_x = 0.00410; cambio al refinar r: 1.8e-15
+  (D_P,c) cara b=1 (d = (1,0,-1)): int_(b=0) w(-H0) = 1.8814 > int_(b=1) w Delta = 0.0006: True
+  (D_P,c) cara b=0 (d = (0,0, 1)): int_(b=1) w(-H0) = 2.0176 > int_(b=0) w Delta = 0.0021: True
+
+eps = 0.05, c = 0.02: max_x eps_c = 0.0554 (< alpha/(1+alpha)^2 = 0.1600)
+  margen de cara (unid. estandarizadas): min_x = 0.00173; absoluto min_x = 0.00201; cambio al refinar r: 2.7e-15
+  (D_P,c) cara b=1 (d = (1,0,-1)): int_(b=0) w(-H0) = 1.8630 > int_(b=1) w Delta = 0.0007: True
+  (D_P,c) cara b=0 (d = (0,0, 1)): int_(b=1) w(-H0) = 1.9903 > int_(b=0) w Delta = 0.0021: True
+
+eps = 0.07, c = 0.00: max_x eps_c = 0.0700 (< alpha/(1+alpha)^2 = 0.1600)
+  margen de cara (unid. estandarizadas): min_x = -0.02823; absoluto min_x = -0.03290; cambio al refinar r: 1.8e-15
+  (D_P,c) cara b=1 (d = (1,0,-1)): int_(b=0) w(-H0) = 1.8503 > int_(b=1) w Delta = 0.0027: True
+  (D_P,c) cara b=0 (d = (0,0, 1)): int_(b=1) w(-H0) = 1.9895 > int_(b=0) w Delta = 0.0068: True
+
+eps = 0.07, c = 0.01: max_x eps_c = 0.0734 (< alpha/(1+alpha)^2 = 0.1600)
+  margen de cara (unid. estandarizadas): min_x = -0.03011; absoluto min_x = -0.03513; cambio al refinar r: 3.1e-15
+  (D_P,c) cara b=1 (d = (1,0,-1)): int_(b=0) w(-H0) = 1.8329 > int_(b=1) w Delta = 0.0029: True
+  (D_P,c) cara b=0 (d = (0,0, 1)): int_(b=1) w(-H0) = 1.9640 > int_(b=0) w Delta = 0.0073: True
+
+eps = 0.07, c = 0.02: max_x eps_c = 0.0774 (< alpha/(1+alpha)^2 = 0.1600)
+  margen de cara (unid. estandarizadas): min_x = -0.03199; absoluto min_x = -0.03734; cambio al refinar r: 3.1e-15
+  (D_P,c) cara b=1 (d = (1,0,-1)): int_(b=0) w(-H0) = 1.8149 > int_(b=1) w Delta = 0.0032: True
+  (D_P,c) cara b=0 (d = (0,0, 1)): int_(b=1) w(-H0) = 1.9372 > int_(b=0) w Delta = 0.0077: True

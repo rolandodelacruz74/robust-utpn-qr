@@ -1,0 +1,10 @@
+alpha = 0.25, lambda0 = 0.75, z_c = 3.0; x ~ N(0,1) truncada a [-3,3], b ~ Bern(0.5)
+eps = 0.05, c = 0.00: Gamma_low = -3.8901, H^c(theta_bar) = -3.9436, diferencia = 0.0535 (se cumple); cambio 151->301 puntos: 3.3e-05; theta_bar = [-0.94   0.417 -0.313  0.673]
+eps = 0.05, c = 0.01: Gamma_low = -3.8511, H^c(theta_bar) = -3.8999, diferencia = 0.0488 (se cumple); cambio 151->301 puntos: 2.5e-05; theta_bar = [-0.937  0.417 -0.313  0.667]
+eps = 0.05, c = 0.02: Gamma_low = -3.8099, H^c(theta_bar) = -3.8542, diferencia = 0.0443 (se cumple); cambio 151->301 puntos: 1.5e-05; theta_bar = [-0.934  0.418 -0.313  0.66 ]
+eps = 0.07, c = 0.00: Gamma_low = -3.8134, H^c(theta_bar) = -3.8417, diferencia = 0.0283 (se cumple); cambio 151->301 puntos: 3.4e-05; theta_bar = [-0.902  0.427 -0.32   0.623]
+eps = 0.07, c = 0.01: Gamma_low = -3.7748, H^c(theta_bar) = -3.7989, diferencia = 0.0241 (se cumple); cambio 151->301 puntos: 2.6e-05; theta_bar = [-0.897  0.428 -0.321  0.612]
+eps = 0.07, c = 0.02: Gamma_low = -3.7340, H^c(theta_bar) = -3.7542, diferencia = 0.0202 (se cumple); cambio 151->301 puntos: 1.7e-05; theta_bar = [-0.891  0.428 -0.321  0.598]
+eps = 0.10, c = 0.00: Gamma_low = -3.7016, H^c(theta_bar) = -3.6903, diferencia = -0.0113 (NO se cumple); cambio 151->301 puntos: 3.6e-05; theta_bar = [-0.805  0.45  -0.337  0.489]
+eps = 0.10, c = 0.01: Gamma_low = -3.6636, H^c(theta_bar) = -3.6490, diferencia = -0.0146 (NO se cumple); cambio 151->301 puntos: 2.8e-05; theta_bar = [-0.788  0.452 -0.339  0.454]
+eps = 0.10, c = 0.02: Gamma_low = -3.6234, H^c(theta_bar) = -3.6058, diferencia = -0.0177 (NO se cumple); cambio 151->301 puntos: 1.9e-05; theta_bar = [-0.766  0.454 -0.341  0.411]

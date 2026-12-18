@@ -1,0 +1,41 @@
+Diseno del Estudio C (p_b = 0.5). ARE = V_MLE completo / V_estimador, por coordenada (int, x, b, lambda).
+Umbral c en escala z = -log y: c = 0.01 corresponde a y > 0.990; sigma0(x) mediana ~ 0.32.
+
+lambda0 = -1.0
+             estimador      c  P(z<c)      int       x       b  lambda
+                   MLE  0.000  0.0000    1.000   1.000   1.000   1.000
+          MLE truncado  0.005  0.0261    0.957   0.979   0.982   0.940
+          MLE truncado  0.010  0.0516    0.917   0.958   0.964   0.884
+          MLE truncado  0.020  0.1011    0.841   0.914   0.928   0.784
+          MLE truncado  0.050  0.2366    0.656   0.779   0.821   0.554
+          MDPDE a=0.25  0.000  0.0000    0.799   0.853   0.862   0.831
+ MDPDE a=0.25 truncado  0.005  0.0261    0.765   0.833   0.847   0.780
+ MDPDE a=0.25 truncado  0.010  0.0516    0.732   0.814   0.831   0.733
+ MDPDE a=0.25 truncado  0.020  0.1011    0.672   0.774   0.799   0.649
+ MDPDE a=0.25 truncado  0.050  0.2366    0.523   0.654   0.705   0.456
+
+lambda0 = 0.75
+             estimador      c  P(z<c)      int       x       b  lambda
+                   MLE  0.000  0.0000    1.000   1.000   1.000   1.000
+          MLE truncado  0.005  0.0068    0.980   0.997   0.998   0.964
+          MLE truncado  0.010  0.0137    0.959   0.994   0.995   0.930
+          MLE truncado  0.020  0.0277    0.920   0.987   0.989   0.865
+          MLE truncado  0.050  0.0722    0.811   0.957   0.968   0.696
+          MDPDE a=0.25  0.000  0.0000    0.871   0.885   0.895   0.921
+ MDPDE a=0.25 truncado  0.005  0.0068    0.853   0.881   0.892   0.887
+ MDPDE a=0.25 truncado  0.010  0.0137    0.835   0.878   0.890   0.854
+ MDPDE a=0.25 truncado  0.020  0.0277    0.799   0.870   0.884   0.792
+ MDPDE a=0.25 truncado  0.050  0.0722    0.702   0.839   0.863   0.633
+
+lambda0 = 3.0
+             estimador      c  P(z<c)      int       x       b  lambda
+                   MLE  0.000  0.0000    1.000   1.000   1.000   1.000
+          MLE truncado  0.005  0.0001    0.998   1.000   1.000   0.997
+          MLE truncado  0.010  0.0002    0.995   1.000   1.000   0.993
+          MLE truncado  0.020  0.0003    0.990   1.000   1.000   0.985
+          MLE truncado  0.050  0.0011    0.972   1.000   1.000   0.959
+          MDPDE a=0.25  0.000  0.0000    0.901   0.909   0.920   0.913
+ MDPDE a=0.25 truncado  0.005  0.0001    0.899   0.909   0.920   0.910
+ MDPDE a=0.25 truncado  0.010  0.0002    0.898   0.909   0.920   0.908
+ MDPDE a=0.25 truncado  0.020  0.0003    0.893   0.909   0.920   0.902
+ MDPDE a=0.25 truncado  0.050  0.0011    0.879   0.909   0.920   0.881
