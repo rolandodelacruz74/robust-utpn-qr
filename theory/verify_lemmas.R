@@ -1,15 +1,15 @@
 # Verificacion numerica de los Lemas 2 y 6 de mdpde_existence.tex
 .libPaths(c("~/Rlib", .libPaths())); source("/home/claude/code/R/sim_functions.R")
-## Lema 2: M / s^a >= 1/(1+a) en una malla de (lambda, a) (sigma = 1, la razon no depende de sigma)
+## Lema A.2 (Material Suplementario): M / s^a >= 1/(1+a) en una malla de (lambda, a) (sigma = 1, la razon no depende de sigma)
 ratio <- function(l, a) { k <- sqrt(1 + a)
   lM <- -(a / 2) * log(2 * pi) - 0.5 * log(1 + a) + pnorm(k * l, log.p = TRUE) - (1 + a) * pnorm(l, log.p = TRUE)
   ls <- if (l >= 0) dnorm(0, log = TRUE) - pnorm(l, log.p = TRUE) else logh(l)
   exp(lM - a * ls) }
 G <- expand.grid(l = c(seq(-60, 10, by = 0.05)), a = c(0.05, 0.1, 0.25, 0.5, 1, 2, 5))
 G$r <- mapply(ratio, G$l, G$a); G$bound <- 1 / (1 + G$a)
-cat("Lema 2: min (M/s^a - 1/(1+a)) =", signif(min(G$r - G$bound), 4), " (debe ser >= 0; tiende a 0 cuando lambda -> -inf)\n")
+cat("Lema A.2: min (M/s^a - 1/(1+a)) =", signif(min(G$r - G$bound), 4), " (debe ser >= 0; tiende a 0 cuando lambda -> -inf)\n")
 print(aggregate(cbind(min_ratio = r, bound) ~ a, G, min))
-## Lema 6: limites de rho en r -> 0 e infinito (lambda0 = 0.75, sigma0 = 1)
+## Lema 4: limites de rho en r -> 0 e infinito (lambda0 = 0.75, sigma0 = 1)
 lam0 <- 0.75; z <- seq(0, 40, by = 0.0005); f0 <- dnorm(z - lam0) / pnorm(lam0); dz <- 0.0005
 rho <- function(r, a) { er <- r * exp(-r * z); M0 <- sum(f0^(1 + a)) * dz
   d <- sum(er^(1 + a) - (1 + 1 / a) * f0 * er^a + f0^(1 + a) / a) * dz

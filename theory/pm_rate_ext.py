@@ -1,4 +1,4 @@
-# Thresholds of Section 5.5 for alpha = 0.1 and 1 at lambda0 = 0.75 (same procedure as pm_rate.py).
+# Thresholds of Section C.4 of the Supplementary Material for alpha = 0.1 and 1 at lambda0 = 0.75 (same procedure as pm_rate.py).
 from multiprocessing import Pool
 import pm_rate
 if __name__ == "__main__":

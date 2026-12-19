@@ -19,7 +19,7 @@ def epsE(alpha, lam0, ngrid=400):
     vals = np.array([rho(g) for g in grid])
     i = np.argmin(vals)
     res = optimize.minimize_scalar(rho, bounds=(grid[max(i-1,0)], grid[min(i+1,ngrid-1)]), method="bounded")
-    # cota demostrada eps_E <= alpha/(1+alpha)^2 (H-Lema 6); la grilla en r no cubre r grande para lambda0 grande
+    # cota demostrada eps_E <= alpha/(1+alpha)^2 (Lema 4); la grilla en r no cubre r grande para lambda0 grande
     return min(res.fun, vals[i], alpha / (1 + alpha) ** 2)
 
 if __name__ == "__main__":

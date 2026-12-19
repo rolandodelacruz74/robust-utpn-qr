@@ -1,4 +1,4 @@
-# eps_E(alpha; lambda0) with a z grid adapted to the scale of the true law (sigma0 = 1); used for Table 1
+# eps_E(alpha; lambda0) with a z grid adapted to the scale of the true law (sigma0 = 1); used for Table A.1 of the Supplementary Material
 # (2 lambda0^2 eps_E for lambda0 = -1, -3, -6, -12) and Remark 2 (lambda0 = 0.75). Floating point.
 import numpy as np
 from scipy import integrate, optimize

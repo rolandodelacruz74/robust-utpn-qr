@@ -1,4 +1,4 @@
-# 50-digit check of the near-face profile h(v) = inf_r H(r, v) - m_E (Lemma 13) for the point-mass thresholds of Section 5.5
+# 50-digit check of the near-face profile h(v) = inf_r H(r, v) - m_E (Lemma C.2) for the point-mass thresholds of Section C.4 of the Supplementary Material
 # and Supplement E, homogeneous model with sigma0 = 1, lambda0 = 0.75. Uses mpmath.
 import mpmath as mp
 mp.mp.dps = 50

@@ -1,4 +1,4 @@
-# Cuantiles de la Tabla tab:mjq para los estimadores truncados: ley ajustada de y dado z > c_hat (evaluacion del EJS, 2026-12-17).
+# Cuantiles de la Tabla tab:mjq para los estimadores truncados: ley ajustada de y dado z > c_hat (revision, 2026-12-17).
 import json, numpy as np
 from scipy.stats import norm
 mj = json.load(open("results/mockjurors.json"))

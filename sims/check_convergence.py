@@ -1,4 +1,4 @@
-# Chequeo de convergencia del optimizador (evaluacion del EJS, 2026-12-17).
+# Chequeo de convergencia del optimizador (revision del 2026-12-17).
 # Reajusta, con las mismas semillas de run_sim.py, MLE y MDPDE (alpha 0.1, 0.25, 0.5) y MDPDE-T (0.25, c=0.01),
 # registrando si la busqueda L-BFGS-B seleccionada (minimo de los tres inicios) termino con exito.
 # Uso: python3 check_convergence.py S2 <escenario> <R>  |  S2m <escenario> <R>  |  S1 <lambda0> <n> <R>

@@ -1,5 +1,5 @@
 # Constants of Theorem 3: I_alpha, kappa_alpha = -inf q_alpha, C_alpha = I_alpha/kappa_alpha, the location t_+ of the
-# interior minimum of q_alpha, and the maximizer of C_alpha in alpha (Remark 6). Floating point.
+# interior minimum of q_alpha, and the maximizer of C_alpha in alpha (Remark 4). Floating point.
 import numpy as np
 from scipy.integrate import quad
 from scipy.optimize import minimize_scalar

@@ -6,8 +6,8 @@ authors:
     given-names: "Rolando"
   - family-names: "Salinas"
     given-names: "Hugo S."
-version: "1.0"
-date-released: "2026-12-18"
+version: "1.1"
+date-released: "2026-12-19"
 license: MIT
 repository-code: "https://github.com/rolandodelacruz74/robust-utpn-qr"
 preferred-citation:

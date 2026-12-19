@@ -1,4 +1,4 @@
-# Numerical point-mass threshold eps*_pm(alpha; lambda0) (Section 5.5 and Table 1): face slope of Lemma 13 by quadrature, near-face grid in (log r, log w), interior multistart; t scanned over 34 log-spaced multiples of E_F Z with local refinement; bisection in eps.
+# Numerical point-mass threshold eps*_pm(alpha; lambda0) (Section C.4 and Table A.1 of the Supplementary Material): face slope of Lemma C.2 by quadrature, near-face grid in (log r, log w), interior multistart; t scanned over 34 log-spaced multiples of E_F Z with local refinement; bisection in eps.
 # Modelo homogeneo con sigma0 = 1. Para (eps, t): la cara gana si el minimo de H sobre E es <= inf sobre el interior.
 # Interior: (i) malla y Nelder-Mead en (log sigma, lambda), lambda en [lam_lo, 8]; (ii) cerca de la cara, coordenadas
 # invariantes de escala (log r, log w), w = 1/(2 lambda^2) en [1e-12, 1/(2 lam_lo^2)], sigma = -lambda/r.
@@ -23,7 +23,7 @@ def face_min(l, e, t, ret_r=False):
     return (val, np.exp(lr)) if ret_r else val
 
 def face_slope(l, e, t, r):
-    # A = d/du H(r, u) en u = 0+ (Lema 13), u = -eta2, con sigma0 = 1 y ley verdadera TPN(l)
+    # A = d/du H(r, u) en u = 0+ (Lema C.2), u = -eta2, con sigma0 = 1 y ley verdadera TPN(l)
     from scipy.integrate import quad
     a = m.A; f0 = lambda z: np.exp(norm.logpdf(z - l) - norm.logcdf(l))
     up = max(l, 0) + 40
@@ -53,7 +53,7 @@ def near_face_min(l, e, t, lam_lo, rs):
     return min(V[k], r.fun)
 
 def gap(l, e, t, lam_lo, rs):
-    # > 0: la cara gana. Requiere pendiente A > 0 en el minimizador de la cara (Lema 13) y que ningun punto interior
+    # > 0: la cara gana. Requiere pendiente A > 0 en el minimizador de la cara (Lema C.2) y que ningun punto interior
     # explorado (lambda >= lam_lo, o w >= 1e-6 cerca de la cara) quede bajo el minimo de la cara.
     F, r = face_min(l, e, t, ret_r=True)
     A = face_slope(l, e, t, r)
